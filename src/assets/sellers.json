@@ -3603,6 +3603,12 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "domain": "petrescue.com.au",
+            "name": "PetRescue",
+            "seller_id": "2145",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "domain": "https://bakkesplugins.com",
             "name": "Bakkesplugins",
             "seller_id": "2013",
